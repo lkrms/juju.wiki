@@ -21,7 +21,7 @@ You probably don't need this. If provided, the prefix will be added to the begin
 This is a global array. Each element is expected to be an array with two elements:
 
 - The full path to a JSON-encoded schema definition file.
-- The connection ID for the target database (or `NULL` if using the default Juju database).
+- The connection ID or connection name for the target database (or `NULL` if using the default Juju database).
 
 Registering a schema in this way will trigger the automatic creation (and maintenance) of database tables and ORM classes.
 
