@@ -20,5 +20,3 @@ e.g. `Australia/Sydney`
 
 See <http://php.net/manual/en/timezones.php>
 
-### JJ_IS_DEBUG
-
