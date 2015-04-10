@@ -22,10 +22,9 @@ Juju schemas are JSON files with the following structure. Explanations follow.
           [
             {
               "name": "field_name",
-              "type": "varchar|nvarchar|text|ntext|blob|int|bigint|decimal|float|double|datetime|enum|boolean|object|objectSet",
+              "type": "varchar|nvarchar|text|ntext|blob|int|bigint|decimal|float|double|datetime|boolean|object|objectSet",
              ["size": null,]
              ["scale": null,]
-             ["valueSet": null,]
              ["phpName": null,]
              ["primaryKey": false,]
              ["required": false,]
@@ -64,10 +63,9 @@ Juju schemas are JSON files with the following structure. Explanations follow.
 ## Column properties
 
 * **name:** The column name, as it will appear in the database.
-* **type:** One of: `varchar`, `nvarchar`, `text`, `ntext`, `blob`, `int`, `bigint`, `decimal`, `float`, `double`, `datetime`, `enum`, `boolean`, `object`, `objectSet`
+* **type:** One of: `varchar`, `nvarchar`, `text`, `ntext`, `blob`, `int`, `bigint`, `decimal`, `float`, `double`, `datetime`, `boolean`, `object`, `objectSet`
 * **size:** The length or precision (total number of digits) of the column. _(optional, default `NULL`)_
 * **scale:** The scale (digits after the decimal point) of the column. _(optional, default `NULL`)_
-* **valueSet:** Comma-delimited values for an enum, e.g. `"M,F"` _(optional, default `NULL`)_
 * **phpName:** Override the default ORM class property name. _(optional, default is column name in CamelCase)_
 * **primaryKey:** If set, this column will be added to the table's primary key. _(optional, default `FALSE`)_
 * **required:** If set, this column will be NOT NULL. _(optional, default `FALSE`)_
