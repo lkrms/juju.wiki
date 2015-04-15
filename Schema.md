@@ -82,5 +82,5 @@ To nest objects within others (i.e. to establish relationships between tables), 
 Additional column properties for `object`s and `objectSet`s:
 
 * **objectType:** Must match a defined table name.
-* **objectStorageColumns:** By default, data for an `object` is stored in one or more columns (one per primary key declared in the object type's definition) called `<columnName>_<primaryKey1ColumnName>[,<columnName>_<primaryKey2ColumnName>...]`. Override this here using an array of column names that matches the declared order of primary keys in the object type's definition. _(optional, default `NULL`)_
+* **objectStorageColumns:** By default, data for an `object` or `objectSet` is stored in one or more columns (one per primary key declared in the object type's definition) called `<columnName>_<primaryKey1ColumnName>[,<columnName>_<primaryKey2ColumnName>...]`. Override this here using an array of column names that matches the declared order of primary keys in the object type's definition. For an `objectSet`, the array must commence with column names that override primary key columns in THIS object's definition. _(optional, default `NULL`)_
 * **objectStorageTable:** By default, data for an `objectSet` is stored in a table called `_ref_<table1name>_<columnName>_<table2name>`. Override this here. _(optional, default `NULL`)_
